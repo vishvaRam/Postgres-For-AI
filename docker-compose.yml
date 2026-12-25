@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: vishva123/postgres-for-ai:18.7
+    image: vishva123/postgres-for-ai:19.0
     container_name: postgres-for-ai
     environment:
       POSTGRES_USER: admin

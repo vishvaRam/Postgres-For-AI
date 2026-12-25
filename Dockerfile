@@ -1,8 +1,8 @@
-FROM postgres:18.7
+FROM postgres:19.0
 
 # Set environment variables
-ENV POSTGRES_VERSION=18
-ENV AGE_VERSION=PG18/v1.8.0-rc0
+ENV POSTGRES_VERSION=19
+ENV AGE_VERSION=PG19/v1.8.0-rc0
 ENV PGVECTOR_VERSION=1.0.0
 
 # Install build dependencies
